@@ -16,3 +16,9 @@ plots/*
 !data/.gitkeep
 !models/.gitkeep
 !plots/.gitkeep
+
+# Local experiment downloads, presentation build outputs and archives
+/deliverables/
+/kaggle_results/
+/kaggle_results_corrected/
+/mobilenet_results.zip
